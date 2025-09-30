@@ -1,0 +1,182 @@
+<p>&lt;!DOCTYPE html&gt;</p>
+<p>&lt;html lang="en"&gt;</p>
+<p>&lt;head&gt;</p>
+<p>&nbsp; &lt;meta charset="UTF-8"&gt;</p>
+<p>&nbsp; &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p>&nbsp; &lt;title&gt;Happy 28th Birthday, Gee!&lt;/title&gt;</p>
+<p>&nbsp; &lt;link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet"&gt;</p>
+<p>&nbsp; &lt;style&gt;</p>
+<p>&nbsp; &nbsp; body {</p>
+<p>&nbsp; &nbsp; &nbsp; margin: 0;</p>
+<p>&nbsp; &nbsp; &nbsp; font-family: 'Poppins', sans-serif;</p>
+<p>&nbsp; &nbsp; &nbsp; /* Soft pink/orange gradient */</p>
+<p>&nbsp; &nbsp; &nbsp; background: linear-gradient(135deg, #ffecd2, #fcb69f);&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; text-align: center;</p>
+<p>&nbsp; &nbsp; &nbsp; color: #333;</p>
+<p>&nbsp; &nbsp; &nbsp; overflow-x: hidden;</p>
+<p>&nbsp; &nbsp; &nbsp; min-height: 100vh;</p>
+<p>&nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; h1 {</p>
+<p>&nbsp; &nbsp; &nbsp; margin-top: 50px;</p>
+<p>&nbsp; &nbsp; &nbsp; font-size: 3em;</p>
+<p>&nbsp; &nbsp; &nbsp; color: #e63946; /* Vibrant Red */</p>
+<p>&nbsp; &nbsp; &nbsp; text-shadow: 2px 2px #fff;</p>
+<p>&nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; h2 {</p>
+<p>&nbsp; &nbsp; &nbsp; color: #e63946;</p>
+<p>&nbsp; &nbsp; &nbsp; border-bottom: 2px solid #ffedec;</p>
+<p>&nbsp; &nbsp; &nbsp; padding-bottom: 10px;</p>
+<p>&nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; .button-container {</p>
+<p>&nbsp; &nbsp; &nbsp; margin: 40px auto;</p>
+<p>&nbsp; &nbsp; &nbsp; display: flex;</p>
+<p>&nbsp; &nbsp; &nbsp; justify-content: center;</p>
+<p>&nbsp; &nbsp; &nbsp; gap: 20px;</p>
+<p>&nbsp; &nbsp; &nbsp; flex-wrap: wrap;</p>
+<p>&nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; /* Button Styling */</p>
+<p>&nbsp; &nbsp; button {</p>
+<p>&nbsp; &nbsp; &nbsp; padding: 15px 25px;</p>
+<p>&nbsp; &nbsp; &nbsp; font-size: 1.1em;</p>
+<p>&nbsp; &nbsp; &nbsp; font-weight: 600;</p>
+<p>&nbsp; &nbsp; &nbsp; border: none;</p>
+<p>&nbsp; &nbsp; &nbsp; border-radius: 30px; /* Pill shape */</p>
+<p>&nbsp; &nbsp; &nbsp; cursor: pointer;</p>
+<p>&nbsp; &nbsp; &nbsp; background: #ff6b6b; /* Bright Coral */</p>
+<p>&nbsp; &nbsp; &nbsp; color: white;</p>
+<p>&nbsp; &nbsp; &nbsp; transition: 0.3s ease-in-out;</p>
+<p>&nbsp; &nbsp; &nbsp; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);</p>
+<p>&nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; button:hover {</p>
+<p>&nbsp; &nbsp; &nbsp; background: #ff4757;</p>
+<p>&nbsp; &nbsp; &nbsp; transform: translateY(-2px) scale(1.02);</p>
+<p>&nbsp; &nbsp; &nbsp; box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);</p>
+<p>&nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; .content {</p>
+<p>&nbsp; &nbsp; &nbsp; margin-top: 30px;</p>
+<p>&nbsp; &nbsp; &nbsp; padding: 20px;</p>
+<p>&nbsp; &nbsp; &nbsp; max-width: 700px;</p>
+<p>&nbsp; &nbsp; &nbsp; margin-left: auto;</p>
+<p>&nbsp; &nbsp; &nbsp; margin-right: auto;</p>
+<p>&nbsp; &nbsp; &nbsp; background: white;</p>
+<p>&nbsp; &nbsp; &nbsp; border-radius: 12px;</p>
+<p>&nbsp; &nbsp; &nbsp; box-shadow: 0px 8px 20px rgba(0,0,0,0.1);</p>
+<p>&nbsp; &nbsp; &nbsp; display: none;</p>
+<p>&nbsp; &nbsp; &nbsp; animation: fadeIn 0.8s ease-in-out;</p>
+<p>&nbsp; &nbsp; &nbsp; text-align: left;</p>
+<p>&nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; /* Removed img styles since there are no images */</p>
+<p>&nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; .memories-text {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; font-size: 1.15em;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; line-height: 1.8;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; padding: 10px;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; text-align: center; /* Center the unique memory message */</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; font-style: italic;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; color: #555;</p>
+<p>&nbsp; &nbsp; }</p>
+<p></p>
+<p>&nbsp; &nbsp; @keyframes fadeIn {</p>
+<p>&nbsp; &nbsp; &nbsp; from {opacity: 0; transform: translateY(20px);}</p>
+<p>&nbsp; &nbsp; &nbsp; to {opacity: 1; transform: translateY(0);}</p>
+<p>&nbsp; &nbsp; }</p>
+<p></p>
+<p>&nbsp; &nbsp; /* Balloon styles for Prank */</p>
+<p>&nbsp; &nbsp; .balloon {</p>
+<p>&nbsp; &nbsp; &nbsp; position: absolute;</p>
+<p>&nbsp; &nbsp; &nbsp; bottom: -150px;</p>
+<p>&nbsp; &nbsp; &nbsp; font-size: 3em;</p>
+<p>&nbsp; &nbsp; &nbsp; animation: floatUp 6s linear forwards;</p>
+<p>&nbsp; &nbsp; &nbsp; z-index: 100;</p>
+<p>&nbsp; &nbsp; &nbsp; pointer-events: none;</p>
+<p>&nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; @keyframes floatUp {</p>
+<p>&nbsp; &nbsp; &nbsp; from { transform: translateY(0) rotate(0deg); opacity: 1; }</p>
+<p>&nbsp; &nbsp; &nbsp; to { transform: translateY(-110vh) rotate(360deg); opacity: 0; }</p>
+<p>&nbsp; &nbsp; }</p>
+<p>&nbsp; &lt;/style&gt;</p>
+<p>&lt;/head&gt;</p>
+<p>&lt;body&gt;</p>
+<p></p>
+<p>&nbsp; &lt;h1&gt;🎉 Happy 28th Birthday, Gee! 🎂&lt;/h1&gt;</p>
+<p></p>
+<p>&nbsp; &lt;div class="button-container"&gt;</p>
+<p>&nbsp; &nbsp; &lt;button onclick="showContent('letter')"&gt;Birthday Letter 💌&lt;/button&gt;</p>
+<p>&nbsp; &nbsp; &lt;button onclick="showContent('memories')"&gt;Memories 📸&lt;/button&gt;</p>
+<p>&nbsp; &nbsp; &lt;button onclick="showContent('gratitude')"&gt;Gratitude 🙏&lt;/button&gt;</p>
+<p>&nbsp; &nbsp; &lt;button onclick="prank()"&gt;Prank 😆&lt;/button&gt;</p>
+<p>&nbsp; &lt;/div&gt;</p>
+<p></p>
+<p>&nbsp; &lt;div id="letter" class="content"&gt;</p>
+<p>&nbsp; &nbsp; &lt;h2&gt;My Birthday Letter to You&lt;/h2&gt;</p>
+<p>&nbsp; &nbsp; &lt;p&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; **Hey gorgeous,** &lt;br&gt;&lt;br&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; You know I love you, right? I wish you a happy and beautiful birthday. I hope you know you're the best mom I know and the sweetest sister anyone could ask for... To more chaos and love!</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;br&gt;&lt;br&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; You're little bird, &lt;br&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; **Jonnah**</p>
+<p>&nbsp; &nbsp; &lt;/p&gt;</p>
+<p>&nbsp; &lt;/div&gt;</p>
+<p></p>
+<p>&nbsp; &lt;div id="memories" class="content"&gt;</p>
+<p>&nbsp; &nbsp; &lt;h2&gt;Our Memories&lt;/h2&gt;</p>
+<p>&nbsp; &nbsp; &lt;p class="memories-text"&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; To more late night gossip and karaoke &lt;br&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; Let's have less mental breakdowns &lt;br&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; To more facts and nerdy stuff &lt;br&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; I hope you know you have made each year special by being my best friend, not like I ever had a choice 😉</p>
+<p>&nbsp; &nbsp; &lt;/p&gt;</p>
+<p>&nbsp; &lt;/div&gt;</p>
+<p></p>
+<p>&nbsp; &lt;div id="gratitude" class="content"&gt;</p>
+<p>&nbsp; &nbsp; &lt;h2&gt;My Gratitude&lt;/h2&gt;</p>
+<p>&nbsp; &nbsp; &lt;p&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; Thank you for always being there for me through thick and thin.&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; I&rsquo;m so grateful for all the laughter, advice, and **love** you&rsquo;ve given me.&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; I wouldn&rsquo;t trade you for the world. You truly are the best sister a person could ask for. 💖</p>
+<p>&nbsp; &nbsp; &lt;/p&gt;</p>
+<p>&nbsp; &lt;/div&gt;</p>
+<p></p>
+<p>&nbsp; &lt;script&gt;</p>
+<p>&nbsp; &nbsp; const originalBackground = "linear-gradient(135deg, #ffecd2, #fcb69f)";</p>
+<p></p>
+<p>&nbsp; &nbsp; function showContent(id) {</p>
+<p>&nbsp; &nbsp; &nbsp; // Hide all contents</p>
+<p>&nbsp; &nbsp; &nbsp; document.querySelectorAll('.content').forEach(div =&gt; {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; div.style.display = 'none';</p>
+<p>&nbsp; &nbsp; &nbsp; });</p>
+<p>&nbsp; &nbsp; &nbsp; // Show the selected one</p>
+<p>&nbsp; &nbsp; &nbsp; // NOTE: We changed the ID from 'pictures' to 'memories' here and in the button.</p>
+<p>&nbsp; &nbsp; &nbsp; document.getElementById(id).style.display = 'block';</p>
+<p>&nbsp; &nbsp; }</p>
+<p></p>
+<p>&nbsp; &nbsp; function prank() {</p>
+<p>&nbsp; &nbsp; &nbsp; // Change background for the duration of the prank</p>
+<p>&nbsp; &nbsp; &nbsp; document.body.style.background = "linear-gradient(135deg, #ff6ec4, #7873f5)";</p>
+<p></p>
+<p>&nbsp; &nbsp; &nbsp; // Generate balloons</p>
+<p>&nbsp; &nbsp; &nbsp; for (let i = 0; i &lt; 20; i++) {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; let balloon = document.createElement("div");</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; balloon.classList.add("balloon");</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; balloon.innerHTML = "🎈";</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; balloon.style.left = Math.random() * window.innerWidth + "px";</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; balloon.style.fontSize = (Math.random() * 2 + 2) + "em";</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; balloon.style.animationDuration = (Math.random() * 4 + 4) + "s";</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; document.body.appendChild(balloon);</p>
+<p></p>
+<p>&nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; // Remove after floating (7 seconds)</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; setTimeout(() =&gt; {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; balloon.remove();</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; }, 7000);</p>
+<p>&nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; // Reset background color after the animation is done (e.g., 7.5 seconds)</p>
+<p>&nbsp; &nbsp; &nbsp; setTimeout(() =&gt; {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; document.body.style.background = originalBackground;</p>
+<p>&nbsp; &nbsp; &nbsp; }, 7500);&nbsp;</p>
+<p>&nbsp; &nbsp; }</p>
+<p>&nbsp; &lt;/script&gt;</p>
+<p></p>
+<p>&lt;/body&gt;</p>
+<p>&lt;/html&gt;</p>
